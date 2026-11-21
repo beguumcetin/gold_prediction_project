@@ -33,3 +33,7 @@ Son 214 satırda model yaklaşık 11.254 ortalama kare hata ve 0,989 R² veriyor
 - `Model/functions.py` içindeki `sayi_duzelt`, yalnızca metinde birden fazla nokta olduğunda değer döndürüyor; bu yüzden tek ondalık noktası olan 1.000 TL altındaki fiyatlar boş geliyor. Bu, Mart 2021'den Haziran 2022 başına kadar uzanan en eski satırları etkiliyor ve onlar eğitimden düşüyor. Model fiilen dosyadaki 1.445 satır yerine 1.070 kullanılabilir satırla çalışıyor: 856 eğitim, 214 test. Fonksiyon düzeltilirse bu satırlar geri gelir.
 - Standartlaştırma, test satırları dahil tüm satırların ortalama ve standart sapmasını kullanıyor.
 - Girdi olarak yalnızca açılış ve kapanış fiyatı olunca, bir regresyonun mevcut seviyenin ötesinde bulabileceği pek bir şey yok. Gecikmeli getiriler, oynaklık ya da döviz kuru denenecek sonraki şeyler olurdu.
+
+## İletişim
+
+Begüm Çetin · begumcetin22@gmail.com · [GitHub](https://github.com/beguumcetin)

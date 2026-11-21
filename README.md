@@ -33,3 +33,7 @@ On the last 214 rows the model gets a mean squared error of about 11,254 and an 
 - `sayi_duzelt` in `Model/functions.py` only returns a value when the text contains more than one dot, so prices below 1,000 TL (which have a single decimal dot) come back empty. This affects the earliest rows, from March 2021 to early June 2022, and they drop out of training. The model effectively uses 1,070 usable rows, 856 for training and 214 for testing, instead of the 1,445 in the file. Fixing the function would bring those rows back.
 - The standardisation uses the mean and standard deviation of all rows, including the test rows.
 - With only the opening and closing price as inputs, there is little for a regression to find beyond the current level. Lagged returns, volatility or the exchange rate would be the next things to try.
+
+## Contact
+
+Begüm Çetin · begumcetin22@gmail.com · [GitHub](https://github.com/beguumcetin)
